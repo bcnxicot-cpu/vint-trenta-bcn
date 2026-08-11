@@ -1,8 +1,8 @@
 import Image from "next/image";
 
 const PHONE = "tel:+34619358417";
-const EMAIL =
-  "mailto:info@vinttrenta.com?subject=Valoración%20de%20una%20pieza&body=Hola%2C%20os%20adjunto%20unas%20fotos%20de%20la%20pieza%20que%20quisiera%20restaurar.%0A%0AMedidas%20aproximadas%3A%0AQué%20le%20ocurre%3A%0A";
+const WHATSAPP =
+  "https://wa.me/34619358417?text=Hola%2C%20os%20escribo%20para%20pedir%20una%20valoración.%20Tengo%20una%20pieza%20que%20me%20gustaría%20restaurar%20y%20puedo%20enviaros%20fotos%20y%20medidas.";
 const MAP = "https://www.google.com/maps?cid=3439002941586692239";
 
 function ArrowIcon() {
@@ -13,10 +13,10 @@ function ArrowIcon() {
   );
 }
 
-function MailIcon() {
+function ChatIcon() {
   return (
     <svg viewBox="0 0 24 24" aria-hidden="true">
-      <path d="M3 6.5h18v11H3zM4 7l8 6 8-6" />
+      <path d="M5 5.5h14v10H9l-4 3v-13z" />
     </svg>
   );
 }
@@ -35,9 +35,9 @@ export default function Home() {
           <a href="#taller">El taller</a>
           <a href="#contacto">Contacto</a>
         </nav>
-        <a className="header-contact" href={EMAIL}>
+        <a className="header-contact" href={WHATSAPP} target="_blank" rel="noreferrer">
           Valorar una pieza
-          <MailIcon />
+          <ChatIcon />
         </a>
       </header>
 
@@ -55,8 +55,8 @@ export default function Home() {
               sin borrar lo que la hace irrepetible.
             </p>
             <div className="hero-actions">
-              <a className="button button-dark" href={EMAIL}>
-                Enviar fotos de mi pieza
+              <a className="button button-dark" href={WHATSAPP} target="_blank" rel="noreferrer">
+                Enviar fotos por WhatsApp
                 <ArrowIcon />
               </a>
               <a className="text-link" href={PHONE}>
@@ -228,7 +228,7 @@ export default function Home() {
           <li>
             <span>1</span>
             <div>
-              <h3>Envíanos varias fotos</h3>
+              <h3>Envíanos varias fotos por WhatsApp</h3>
               <p>Una vista completa, los desperfectos y cualquier detalle que te preocupe.</p>
             </div>
           </li>
@@ -256,8 +256,8 @@ export default function Home() {
           <p>
             Mándanos unas fotos y dinos qué le ocurre. Te responderemos con el siguiente paso.
           </p>
-          <a className="button button-paper" href={EMAIL}>
-            Enviar fotos de mi pieza
+          <a className="button button-paper" href={WHATSAPP} target="_blank" rel="noreferrer">
+            Enviar fotos por WhatsApp
             <ArrowIcon />
           </a>
         </div>
