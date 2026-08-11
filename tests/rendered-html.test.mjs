@@ -11,6 +11,8 @@ test("la página está renderizada con el mensaje y los contactos principales", 
   assert.match(html, /reemplazan/);
   assert.match(html, /info@vinttrenta\.com/);
   assert.match(html, /619 358 417/);
+  assert.match(html, /wa\.me\/34619358417/);
+  assert.match(html, /Enviar fotos por WhatsApp/);
 });
 
 test("la página contiene trabajos reales, especialidades y prueba social", async () => {
